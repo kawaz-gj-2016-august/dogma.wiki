@@ -6,6 +6,8 @@ http://fgj.igda.jp/?p=3669
 
 ## タイムスケジュール
 
+[詳細版はこちら](https://docs.google.com/spreadsheets/d/1swf_e43huLHtaBUz0oDHfPM7CV7BteCIQY-TnHYnc9A/edit#gid=0)
+
 ### 8/11
 
 * テーマ発表
